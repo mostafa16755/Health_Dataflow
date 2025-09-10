@@ -1,0 +1,20 @@
+{
+    "selectors": {
+        "clinic_list_container": ".tg-view.tg-grid-view",
+        "clinic_link": "a",
+        "clinic_namee": "h3 a",
+        "clinic_info": "div.tg-usercontactinfo",
+        "clinic_name": "div.tg-usercontactinfo > h3",
+        "address": "ul.tg-doccontactinfo li address",
+        "phone": "ul.tg-doccontactinfo a[href^='tel:']",
+        "email": "ul.tg-doccontactinfo > li > a",
+        "website": "ul.tg-doccontactinfo > li:has(i.fa-link) > a",
+        "about_section": "div.tg-aboutuser div.tg-description p",
+        "languages_section": "div.tg-doctor-profile > ul.tg-tags li > a",
+        "specializations_section": "div.specialities-wrap span:last-child",
+        "services_section": "div.tg-service.tg-panel",
+        "service_name": "div.tg-accordionheading h4 span:first-child",
+        "service_price": "div.tg-accordionheading h4 span:last-child",
+        "service_description": "div.tg-panelcontent div.tg-description p"
+    }
+}
