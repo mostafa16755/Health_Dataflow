@@ -1,0 +1,1061 @@
+[
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Dr Milutina Ivkovića 2a",
+    "phone": "011 26 44 036",
+    "email": "mailto:direkcija@apotekaplus.rs?subject:Hello",
+    "website": "http://apotekaplus.rs",
+    "about": "Apoteka PLUS je znak koji nosi veliki broj apoteka širom Srbije.\nOvo nije novo ime za te apoteke, već je novo obeležje koje predstavlja podršku više i poseban način brige o Vama, korisnicima usluga apoteka.\nApoteke koje su do sada bile poznate pod različitim imenima, sada zajedno kreiraju ponudu i visoki nivo usluga, sa namerom da Vam pomognu da imate bolji kvaliteta života.",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apoteke-plus/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Stefana Nemanje 194",
+    "phone": "020 60 07 44",
+    "email": "mailto:agpharmacy@hotmail.com?subject:Hello",
+    "website": null,
+    "about": "Ističemo se dobrom radnom etikom, korektni smo i uvek poštujemo sve dogovore i vremenske rokove.\nNaši zaposleni su veoma profesionalni i odlikuju se radnom etikom, efikasnošću i dugogodišnjim iskustvom.\nUkoliko Vas interesuje jedinstvena kombinacija kvaliteta i dobre cene, obratite nam se sa poverenjem.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/ag-pharmacy/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Bulevar cara Lazara 76",
+    "phone": "021/ 636 22 55",
+    "email": "http://www.prodaja.zelena-apoteka.com",
+    "website": "http://www.prodaja.zelena-apoteka.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozelenaapotekadavidovacns4/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Laze Nančića 4",
+    "phone": "021/ 270 02 72",
+    "email": "http://www.prodaja.zelena-apoteka.com",
+    "website": "http://www.prodaja.zelena-apoteka.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozelenaapotekadavidovacns3/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Olge Petrov 36",
+    "phone": "021/ 270 39 31",
+    "email": "http://www.prodaja.zelena-apoteka.com",
+    "website": "http://www.prodaja.zelena-apoteka.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozelenaapotekadavidovacns2/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Futoška 89",
+    "phone": "021/ 422 717",
+    "email": "mailto:info@zelena-apoteka.com?subject:Hello",
+    "website": "http://www.prodaja.zelena-apoteka.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozelenaapotekadavidovacns1/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Rumenačka 29",
+    "phone": "021/ 510 533",
+    "email": "http://www.zegin.rs",
+    "website": "http://www.zegin.rs",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozeginns4/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Bulevar Oslobođenja 127",
+    "phone": "021/ 450 171",
+    "email": "http://www.zegin.rs",
+    "website": "http://www.zegin.rs",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozeginns3/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Rumenačka 112",
+    "phone": "021/ 233 02 27",
+    "email": "http://www.zegin.rs",
+    "website": "http://www.zegin.rs",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozeginns2/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Fruškogorska 12",
+    "phone": "021/ 454 192",
+    "email": "mailto:info@zegin.rs?subject:Hello",
+    "website": "http://www.zegin.rs",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozeginns1/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Temerinska 2",
+    "phone": "021/ 210 12 46",
+    "email": null,
+    "website": null,
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apozdravljens/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Bulevar oslobođenja 57a",
+    "phone": "021/ 662 12 11",
+    "email": "http://www.apotekaviva.com",
+    "website": "http://www.apotekaviva.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apovivans4/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Kralja Petra I 18",
+    "phone": "021/ 821 200",
+    "email": "http://www.apotekaviva.com",
+    "website": "http://www.apotekaviva.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apovivans3/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Kisačka 27",
+    "phone": "021/ 500 950",
+    "email": "http://www.apotekaviva.com",
+    "website": "http://www.apotekaviva.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apovivans2/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Bulevar oslobođenja 105",
+    "phone": "021/ 662 23 34",
+    "email": "http://www.apotekaviva.com",
+    "website": "http://www.apotekaviva.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apovivans1/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Maksima Gorkog 17a",
+    "phone": "021/ 661 56 70",
+    "email": "mailto:apotekaviktorija@gmail.com?subject:Hello",
+    "website": "http://www.apotekaviktorija.com",
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apoviktorijans/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Bulevar cara Lazara 88",
+    "phone": "021/ 636 40 02",
+    "email": null,
+    "website": null,
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apounans/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Bulevar oslobođenja 66",
+    "phone": "021/ 547 737",
+    "email": null,
+    "website": null,
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apotilians6/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Novosadski put 85a",
+    "phone": "021/ 820 308",
+    "email": null,
+    "website": null,
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apotilians5/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Narodnog fronta 21",
+    "phone": "021/ 236 48 78",
+    "email": null,
+    "website": null,
+    "about": null,
+    "languages": null,
+    "specializations": null,
+    "services": null,
+    "source_file": "apoteke_links.csv",
+    "url": "https://poliklinike.rs/apoteke/apotilians4/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Bulevar cara Lazara 81",
+    "phone": "021 44 22 24",
+    "email": "mailto:office@limana.rs?subject:Hello",
+    "website": "http://www.limana.rs",
+    "about": "LIMANA je internistička ordinacija koju pokreće želja da svojim pacijentima pruži brzu i kvalitetnu dijagnostiku i najviši nivo lečenja.\nU našoj ordinaciji možete obaviti veliki broj dijagnostičkih pregleda iz oblasti interne medicine i svih njenih grana.Stručni tim naše ordinacije predvođen dr sci. med. Miroslavom Sladojević pružiće Vam preglede u skladu sa savremenom kliničkom praksom.\nLimana sarađuje sa lekarima sa dugogodišnjim iskustvom iz oblasti interne medicine i njenih grana kao što su kardiologija, pulmologija i alergologija, endokrinologija, nefrologija i imunologija, gastroenterologija, hematologija i onkologija. Svoje bogato kliničko iskustvo naši lekari stekli su radom u vodećim kliničkim centrima u Vojvodini.\nLimana poseduje četiri ordinacije opremljene najsavremenijom opremom i formirana je na način da pacijentima pruži najbolje moguće uslove.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Alergolog",
+      "Endokrinolog",
+      "Gastroenterolog",
+      "Gastroenterološke ordinacije",
+      "Hematolog",
+      "Imunolog",
+      "Internista",
+      "Kardiolog",
+      "Kardiološke ordinacije",
+      "Nefrolog",
+      "Onkolog",
+      "Ordinacija za endokrinologiju",
+      "Ordinacije interne medicine",
+      "Ordinacije za alegijske bolesti",
+      "Ordinacije za plućne bolesti",
+      "Ordinacije za ultrazvuk",
+      "Pulmolog",
+      "Radiolog",
+      "Radiološke ordinacije"
+    ],
+    "services": [
+      {
+        "name": "Pregled kardiologa",
+        "price": "4000",
+        "description": null
+      },
+      {
+        "name": "Kardiološki pregled + EKG + EHO",
+        "price": "5000",
+        "description": null
+      },
+      {
+        "name": "Ehokardiografski pregled",
+        "price": "3000",
+        "description": "Ultrazvuk srca"
+      },
+      {
+        "name": "Test opterećenjem",
+        "price": "3500",
+        "description": "Ergometrija"
+      },
+      {
+        "name": "24h Holter monitoring EKG-a",
+        "price": "3500",
+        "description": null
+      },
+      {
+        "name": "24h Holter monitoring krvnog pritiska",
+        "price": "2500",
+        "description": null
+      },
+      {
+        "name": "Dopler karotida",
+        "price": "3000",
+        "description": null
+      },
+      {
+        "name": "Pregled pulmologa",
+        "price": "4000",
+        "description": null
+      },
+      {
+        "name": "Pregled endokrinologa",
+        "price": "4000",
+        "description": null
+      },
+      {
+        "name": "Pregled hematologa",
+        "price": "4000",
+        "description": null
+      },
+      {
+        "name": "Pregled nefrologa - imunologa",
+        "price": "4000",
+        "description": null
+      },
+      {
+        "name": "Pregled onkologa",
+        "price": "4000",
+        "description": null
+      },
+      {
+        "name": "Pregled specijaliste interniste",
+        "price": "3500",
+        "description": null
+      },
+      {
+        "name": "Pregled gastroenterologa",
+        "price": "4000",
+        "description": null
+      },
+      {
+        "name": "Ultrazvuk gornjeg i donjeg abdomena",
+        "price": "3000",
+        "description": null
+      }
+    ],
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/limana/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Majevička 16",
+    "phone": "065 22 24 763",
+    "email": "mailto:cimordinacija@gmail.com?subject:Hello",
+    "website": "http://www.cim.rs/",
+    "about": "U Centru Integrativne Medicine kombinujemo znanja i tehnologije moderne medicine, sa mudrostima alternativne medicine, akupunkture.\nOslobodite se bola u leđima, kolenu, ili kičmi, podmladite i zategnite lice(fileri, botoks), preoblikujte telo(kavitacija, radio frekventni lifting!\nGodine 1990. osnovana je u Novom Sadu privatna ordinacija opšte medicine i akupunkture VIT-MED, ali već posle dve godine menja ime u ACU-MEDICA, dok 1996. prerasta u “Specijalističku ordinaciju za fizikalnu medicinu i rehabilitaciju”.\nUvodeći savremene metode dijagnostike i terapije, šireći interesovanja na bolesti i stanja van okvira fizikalne medicine, kao i uključujući svetski trend holističkog, integrativnog pristupa bolesniku, tj.organizmu kao psiho-fizičkoj celini, dobija naziv CENTAR INTEGRATIVNE MEDICINE (CIM)",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Ordinacije za fizikalnu medicinu i rehabilitaciju"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/cimordinacija/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Brankova 11",
+    "phone": "011 32 82 481",
+    "email": "mailto:ordinacija@vunjak.rs?subject:Hello",
+    "website": "https://vunjak.rs/",
+    "about": "Stomatološka ordinacija Vunjak Tim osnovana je 2003. godine sa ciljem da stomatologiju učini jednako dostupnom svima.\nNa idealnoj lokaciji u strogom centru grada na Zelenom vencu očekuje Vas tim doktora različitih specijalnosti koji će preuzeti kompletnu brigu o zdravlju i lepoti Vašeg osmeha.\nU skladu sa idejom da svako ima pravo na savršen osmeh, zubarska ordinacija Vunjak tim pruža visokokvalitetne usluge iz svih oblasti stomatologije po pristupačnim cenama koje su prilagođene širokom krugu ljudi.\nPored toga, nastojimo da sve naše pacijente edukujemo o važnosti oralne higijene i promovišemo estetiku osmeha.\nSa posebnom pažnjom prilagodjavamo se vašem budžetu. Uspostavili smo partnerske odnose sa brojnim kompanijama kako bismo našim pacijentima učinili stomatološke usluge lako dostupnim.\nSklopili smo ugovore sa brojnim kompanijama i omogućili vam, ukoliko ste njihov zaposleni, posebnu tarifu kao i plaćanje putem administrativne zabrane na 12 mesečnih rata.Povezali smo se i sa osiguravajućim kućama i omogućili naše usluge svim njihovim osiguranicima sa polisama zdravstvenog osiguranja.\nPored toga, uz Masterata kreditnu karticu Societe Generale banke kod nas mozete usluge platiti na 6, 18 ili čak 24 mesečne rate bez kamate.\nVunjak tim pruža sveobuhvatnu podršku: multidisciplinarnu specijalističku uslugu, najsavremenije materijale i opremu, potpunu administrativnu podršku.\nVunjak tim čine doktori opšte stomatologije, specijalisti ortodoncije, oralne hirurgije, protetike, parodontologije i implantologije. Naš stomatološki tim omogućava definisanje najadekvatnije strategije lečenja individualno za svakog pacijenta.\nVunjak tim stomatološka oprdinacija posluje u savremeno opremljenom prostoru i koristi najsavremenije materijale u radu.\nOkupivši vrhunski tim stručnjaka različitih specijalnosti na jednom mestu, stomatološka ordinacija Vunjak Tim obezbeđuje protokole lečenja potpuno individualno prilagođene svakom pacijentu. Pored toga, obezbedili smo online dijagnostiku, besplatno, na našem sajtu.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": [
+      {
+        "name": "Pregled, dijagnoza, plan terapije",
+        "price": "Besplatno",
+        "description": null
+      },
+      {
+        "name": "Implanti Standard AlfaBio",
+        "price": "510eu",
+        "description": null
+      },
+      {
+        "name": "Implanti Nobel BioCare",
+        "price": "780eu",
+        "description": null
+      },
+      {
+        "name": "Implanti Premium Straumann",
+        "price": "935eu",
+        "description": null
+      },
+      {
+        "name": "Metalkeramička krunica na implantu",
+        "price": "130eu",
+        "description": null
+      },
+      {
+        "name": "Metalkeramička krunica",
+        "price": "105eu",
+        "description": null
+      },
+      {
+        "name": "Bezmetalna keramička krunica (CadCam)",
+        "price": "235eu",
+        "description": null
+      },
+      {
+        "name": "Faseta keramička (vinir)",
+        "price": "210eu",
+        "description": null
+      },
+      {
+        "name": "Metalna ili fiberglas nadogradnja",
+        "price": "50eu",
+        "description": null
+      },
+      {
+        "name": "Totalna proteza",
+        "price": "235eu",
+        "description": null
+      },
+      {
+        "name": "Parcijalna skeletirana proteza",
+        "price": "375eu",
+        "description": null
+      },
+      {
+        "name": "Privremena kruna (CadCam)",
+        "price": "25-45eu",
+        "description": null
+      },
+      {
+        "name": "Fiksni aparat (po vilici)",
+        "price": "590eu",
+        "description": null
+      },
+      {
+        "name": "Fiksni aparat estetski (po vilici)",
+        "price": "780eu",
+        "description": null
+      },
+      {
+        "name": "Incognito lingvalni fiksni aparat",
+        "price": "od 1300eu",
+        "description": null
+      },
+      {
+        "name": "Retenciona folija",
+        "price": "65eu",
+        "description": null
+      },
+      {
+        "name": "Pokretni aparat (proteza za decu po vilici)",
+        "price": "235eu",
+        "description": null
+      },
+      {
+        "name": "Bimaksilarni aparat (za decu, obe vilice)",
+        "price": "390eu",
+        "description": null
+      }
+    ],
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/nikola-vunjak/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Kralja Milutina 51",
+    "phone": "011 36 12 415",
+    "email": "mailto:drradlovacki@hotmail.com?subject:Hello",
+    "website": "http://www.protetica.com/",
+    "about": "Specijalistička ordinacija stomatološke protetike Dr Radlovački it tim se nalazi su centru Beograda , neposrednoj blizini Trga Slavija.\nZahvaljujući velikom poverenju pacijenata i uvazavanju istih ,ordinacija vec 25 godina posluje, prateći saremene trendove i na taj način pružjući najbolje iz svih oblasti stomatologije.\nUpoznavajući rad sa pacijentima i osluškivajući njihove potrebe razvili smo koncept koji nas vodi.\nOn se zasniva pre svega na bezbolnom radu u prijatnoj atmosferi i ambijentu ,uvažavajući često strah od intevencija kod pacijenata.Ne spuštajući nivo kvaliteta usluga , vreme provedeno na stomatološkoj stolici se smatra kao bitan parameter konfornosti pacijenta.Koncept, sve najednom mestu ,podrazumeva dijagnostiku,snimanje zuba rvg senzorom,pruzanje usluga svih oblasti, kao i rad zubne tehnike pri ordinaciji zaokruzuje ovajnkoncept.\nPosebna pažnja se poklanja predprotetskoj pripremi zuba, pre svega zaustavljanja simptoma oboljenja desni.Takodje je zastupljena edukacija pacijenata kako bi doprineli zdravlju usta i zuba i produzili trajnost stomatoloskih radova.\nTim strucnjaka je otvoren za konsultacije na razne nacine i u elektronsko formi.\nMozete nam poslati Vase snimke na nasu e – mail adresu /drradlovacki@hotmail.com / i dobicete srucno misljenje i plan mogucih terapija.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": [
+      {
+        "name": "Gummy Smile",
+        "price": "25eu",
+        "description": null
+      },
+      {
+        "name": "Viniri",
+        "price": "240eu",
+        "description": null
+      },
+      {
+        "name": "Bele Plombe",
+        "price": "20-40eu",
+        "description": null
+      },
+      {
+        "name": "Beljenje zuba Kućno",
+        "price": "150eu",
+        "description": null
+      },
+      {
+        "name": "Beljenja zuba Ordinacijsko",
+        "price": "150eu",
+        "description": null
+      },
+      {
+        "name": "Folije",
+        "price": "150eu",
+        "description": "Po foliji"
+      },
+      {
+        "name": "Lingvalne metalne proteze (ortodontski aparati) Po vilici",
+        "price": "1000eu",
+        "description": null
+      },
+      {
+        "name": "Samoligirajući aparat, kojima je potrebna ređa kontrola Po vilici",
+        "price": "900eu",
+        "description": null
+      },
+      {
+        "name": "Ortodontski fiksni aparat sa providim (cirkonskim) breketima Po vilici",
+        "price": "1000eu",
+        "description": null
+      },
+      {
+        "name": "Klasični ortodontski aparat sa metalnim breketima Po vilici",
+        "price": "700eu",
+        "description": null
+      },
+      {
+        "name": "Čišćenje Kamenca sa peskiranjem",
+        "price": "20eu",
+        "description": null
+      },
+      {
+        "name": "Lečenje Kanala Korena",
+        "price": "40-60eu",
+        "description": null
+      },
+      {
+        "name": "Lečenje Parodontopatije ( po zubu)",
+        "price": "40eu",
+        "description": null
+      },
+      {
+        "name": "Podizanje Sinusa (po strani)",
+        "price": "500eu",
+        "description": null
+      },
+      {
+        "name": "Vadjenje Umnjaka",
+        "price": "40eu",
+        "description": null
+      },
+      {
+        "name": "Vadjenje Impkatiranog Umnjaka",
+        "price": "90eu",
+        "description": null
+      },
+      {
+        "name": "Implant Biocare Active",
+        "price": "800eu",
+        "description": null
+      },
+      {
+        "name": "Implant Strauman",
+        "price": "550eu",
+        "description": null
+      },
+      {
+        "name": "Implant Biohorizons",
+        "price": "450eu",
+        "description": null
+      },
+      {
+        "name": "Ugradnja Veznih elemenata na Vizilu",
+        "price": "150eu",
+        "description": null
+      },
+      {
+        "name": "Parcijalna Skeletirana (Vizil Proteze)",
+        "price": "350eu",
+        "description": null
+      },
+      {
+        "name": "Parcijalna Akrilatna Proteza",
+        "price": "210eu",
+        "description": null
+      },
+      {
+        "name": "Totalne Proteze",
+        "price": "250eu",
+        "description": null
+      },
+      {
+        "name": "Protetika Na implantima (po implantu)",
+        "price": "200eu",
+        "description": null
+      },
+      {
+        "name": "Keramičke Krunice",
+        "price": "240eu",
+        "description": null
+      },
+      {
+        "name": "Metalo-Keramička Krunica Most po članu",
+        "price": "100eu",
+        "description": null
+      },
+      {
+        "name": "Keramički Inleji , Overlej, Onlej",
+        "price": "200eu",
+        "description": null
+      }
+    ],
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/djordje-radlovacki/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Koste Abraševića 44",
+    "phone": "063 82 17 839",
+    "email": "mailto:info@dentalbobic.com?subject:Hello",
+    "website": "https://dentalbobic.com/",
+    "about": "Dental Centar Bobić – Novi Sad je stomatološka ordinacija osnovana 2011. godine sa ciljem da Srbiju i Novi Sad postavi na mapu stomatološkog turizma i pruži stomatološke usluge po najvišim svetskim standardima pacijentima iz Novog Sada.\nSTOMATOLOŠKE USLUGEZubni implantatiKrunice i mostoviIspravljanje zubaALL-ON-4/ALL-ON-6Proteze na implantatimaFasete - Ljuskice - Viniri\nKljuč našeg uspeha u kreiranju novih osmeha je timski rad i zalaganje svakog pojedinačnog člana kolektiva.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": [
+      {
+        "name": "Kratak konsultativni pregled",
+        "price": "Ne naplaćuje se",
+        "description": null
+      },
+      {
+        "name": "Pregled sa izradom plana terapije",
+        "price": "2.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Prva pomoć",
+        "price": "1.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Bela plomba (mala)",
+        "price": "",
+        "description": "2.000 Din."
+      },
+      {
+        "name": "Bela plomba (srednja)",
+        "price": "2.500 Din.",
+        "description": null
+      },
+      {
+        "name": "Bela plomba (velika)",
+        "price": "3.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Endodontsko lečenje zuba (1 koren)",
+        "price": "3.500 Din.",
+        "description": null
+      },
+      {
+        "name": "Endodontsko lečenje zuba (2 korena)",
+        "price": "5.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Endodontsko lečenje zuba (3 korena)",
+        "price": "6.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Skidanje kamenca sa poliranjem zuba",
+        "price": "2.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Lasersko beljenje zuba",
+        "price": "18.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Troslojna kompozitna faseta",
+        "price": "5.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Implantat MIS",
+        "price": "34.800 Din.",
+        "description": null
+      },
+      {
+        "name": "Abatment",
+        "price": "7.200 Din.",
+        "description": null
+      },
+      {
+        "name": "Rutinsko vađenje stalnih zuba",
+        "price": "2.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Metalokeramička krunica",
+        "price": "9.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Bezmetalna krunica",
+        "price": "18.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Metalokeramička krunica na implantatu",
+        "price": "14.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Totalna proteza",
+        "price": "24.000 Din.",
+        "description": null
+      },
+      {
+        "name": "Mini implant C-Tech",
+        "price": "22.000 Din.",
+        "description": null
+      }
+    ],
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/ordinacijabobic/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Strahinjića Bana bb",
+    "phone": "064 13 21 732",
+    "email": "http://www.dumident.com/",
+    "website": "http://www.dumident.com/",
+    "about": "Dumident kao porodična ordinacija brine o zdravlju zuba svih članova porodice.\nNudimo rešenje za probleme oralnog zdravlja svih starosnih grupa.Našim najmlađim pacijentima vršimo sanaciju mlečnih zuba, edukaciju pravilnog pranja zuba, zalivanje fisura i koreckiju svih ortodontskih anomalija mobilnim i fiksnim ortodontskim protezama.\nZa stariju starosnu grupu pored usluga iz opšte i estetske stomatologije vršimo nadoknadu jednog ili više zuba bezmetalnim- cirkonijum i metalo-keramičkim krunicama i mostovima. Kod najstarijih članova porodice vršimo potpunu rehabilitaciju dentoalveolarnog sistema (ili zuba i vilica) parcijalnim, totalnim ili vizil protezama.\nU DumiDent blog sekciji možete naći puno korisnih saveta i informacija o održavanju vašeg oralnog zdravlja.\nNalazimo se u strogom centru Niša, nadomak glavnog gradskog trga, na adresi:Poslovni centar AMBASADOR, lokal 56Ulica Strahinjića Bana bb, 1.sprat18000 Niš, Srbija",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/dumident/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Dusana Vukasovica 46A",
+    "phone": "062 77 80 80",
+    "email": "mailto:lekodent@outlook.com?subject:Hello",
+    "website": null,
+    "about": "Stomatološka ordinacija LEKO - DENT započela je sa radom 2016. godine i nudi kompletne stomatološke usluge za sve članove vaše porodice.\nKontinuirano obrazovanje, usavršavanje i stalna želja da sledimo nove tehnologije i trendove u savremenoj stomatologiji su naš cilj.\nNa ovaj način smo sigurni da pacijentu možemo pružiti maksimalnu uslugu i opravdati vaše poverenje.\nU prijatnom ambijentu naše klinike dočekaće vas naši stomatolozi Kuangiin Zhang i dr Leo Drakulić koji su posvećeni jednom cilju, a to je vaš vedar i srećan osmeh.\nPružamo usluge iz sledećih oblasti stomatologije:\n- Preventivna stomatologija- Konzervativna stomatologija- Zubna protetika- Ortodoncija- Estetska stomatologija- Oralna hirurgija\nPrioritet u našem radu na LEKO-DENT klinici je uvek udobnost pacijenta, zbog čega u svom poslu koristimo individualni pristup. Svi naši tretmani su minimalno invazivni i apsolutno sigurni, što kod naših klijenata stvara visok nivo poverenja i sigurnosti.\nPosetite nas i ukažite nam svoje poverenje, a mi ćemo vaš osmeh učiniti jedinstvenim i lepim.\nVaš LEKO-DENT tim.",
+    "languages": [
+      "Kineski",
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/lekodent/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Zmaj Ognjena Vuka 3",
+    "phone": "063 85 21 553",
+    "email": "mailto:dr.ljubojev@yahoo.com?subject:Hello",
+    "website": "http://www.zubarns.com/",
+    "about": "Dobrodošli u ordinaciju „Dr Svjetlana Ljubojev” koja će vam pružiti stomatološke usluge na najvišem profesionalnom nivou.\nTrudimo se da kontinuiranim usavršavanjem, savremenom opremom i materijalima omogućimo uspešnu dijagnozu i terapiju. Takođe želimo dobrodošlicu svim budućim pacijentima, te da u prijatnom ambijentu  naše ordinacije steknu sigurnost, a sa stomatolozima ćete ostvariti pravi drugarski odnos, pun poverenja.\nPregledi i konsultacije su besplatni.\nZa hitne intervencije smo dostupni do 20h.Pozovite nas!\nPopust za studente 20%!\nBeljenje zuba za samo 120€!\nZmaj Ognjena Vuka 3/4 (na uglu zgrade Bulevar Kralja Petra I, br. 8)Novi Sad",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/drsvjetlana/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Bul. M.Pupina 4",
+    "phone": "011 31 11 411",
+    "email": "mailto:ordinacija@epilion.rs?subject:Hello",
+    "website": "http://www.epilion.rs",
+    "about": "Od prvog dermatološkog lasera u Srbiji (2000.) do danas, Epilion ostaje pionir vrhunske tehnologije.\nTokom godina ovaj laserski centar postao je prepoznatljiv kako po tretmanima trajne epilacije, tako i po inovativnim metodama podmlađivanja lica, oblikovanja tela, laserske dermatologije i ginekologije. Epilion trenutno radi sa šest dermatoloških lasera i to su: GentleLase i GentleLase Pro (aleksandritski), VBeam (Pulse dye), SP Dynamis (Nd:Yag, Er:Yag) i AcuPulse (CO2).\nUz najnovije trendove iz oblasti laserske dermatologije, ljubazno i stručno osoblje Epilion Derma Laser Centra svojim klijentima pored kvalitetne i sigurne usluge pruža i najviši nivo lične pažnje i posvećenosti.\nLaserski tretmani:Epilacija laserom,Uklanjanje strija i ožiljaka,Uklanjanje vaskularnih promena,Laserska ginekologija,Tretman protiv hrkanja,Lečenje gljivične infekcije noktijuLečenje akni i ožiljaka od akni.\nAnti Aging tretmani:Laserski piling,4D & 5D lasersko podmlađivanje,BotoksHijaluronski fileri,PRP tretman,SYNERI+ 4u1 tretman,Biorevitalizacija.\nOblikovanje tela:Kriolipoliza,Laserlipo (laserska lipoliza)Lipoliticima (injekciona lipoliza),ZWave (tretman protiv celulita).\nOstale usluge:Visia 3D pregled lica,Radiotalasna hirurgija,Dermatoskopija,Kriohirurgija.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Dermatolog",
+      "Dermatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/epilion-derma-laser/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Preradoviceva 1a",
+    "phone": "063 86 37 532",
+    "email": "mailto:bilicdent@gmail.com?subject:Hello",
+    "website": null,
+    "about": "Imajte dovoljno razloga za smeh a mi cemo osmeh upotpuniti Vašim samopouzdanjem. Ordinacija Dr Bilić sa Vama od 2003. godine.Sve vrste stomatoloskih usluga.",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/bilicdent/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Kralja Petra I 95A",
+    "phone": "069 13 33 034",
+    "email": null,
+    "website": null,
+    "about": "U ordinaciji Unident NS, na lokaciji Sremska Mitrovica, dočekaće Vas prijatan ambijent i vrhunska usluga od strane ruskih specijalista.",
+    "languages": [
+      "Engleski",
+      "Ruski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/stomatolog/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Ratarska 17",
+    "phone": "064 12 89 426",
+    "email": null,
+    "website": null,
+    "about": "Privatna pedijatrijska ordinacija, osnovana 2013. godine, na lokaciji Sremska Mitrovica, Ratarska 17.\nNa usluzi Vama i Vašem detetu.",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": [
+      "Pedijatar",
+      "Pedijatrijske ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/drandricsanja/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Cetinjska12, Ćuprija",
+    "phone": "061 66 67 929",
+    "email": "mailto:logoped.cuprija@gmail.com?subject:Hello",
+    "website": "https://logopedcuprija.wordpress.com/",
+    "about": "U našem logopedskom kabinetu vršimo sve usluge dijagnostike i tretmana govorno-jezičkih poremećaja u cilju rehabilitacije i postizanja maksimalnih rezultata.",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": [
+      "Audiolog",
+      "Logoped"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/logoped-cuprija/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Venac Slobode 4/2",
+    "phone": "064 61 51 466",
+    "email": "mailto:uros.jovanovich@gmail.com?subject:Hello",
+    "website": null,
+    "about": "Stomatoloska ordinacija \"ZUBAR\" Dr Uros Jovanovic omogucava Vam da lako I sigurno vratite osmeh na Vase lice koristeci se sistemima savremene stomatologije.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/zub_ar/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Pere Mačkatovca 102",
+    "phone": "017 42 33 24",
+    "email": "mailto:eliksirvr@gmail.com?subject:Hello",
+    "website": null,
+    "about": "Specijalisticka ordinacija \"Eliksir\" prva je privatna lekarska ordinacija U Vranju, osnovana 1994. godine. Osnivac i vlasnik je Dr Miodrag Stojkovic, specijalista interne medicine.",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": [
+      "Internista",
+      "Ordinacije za ultrazvuk"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/eliksir/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Šumadijska 5",
+    "phone": "034 68 11 694",
+    "email": "mailto:topdentirdinacija@gmail.com?subject:Hello",
+    "website": null,
+    "about": "Stomatološka ordinacija Top Dent centar nalazi se u srcu Šumadije u Topoli.\nVeć 15 godina dr Đorđe Grubić u saradnji sa njegovim stručnim timom brine o zdravlju Vaših zuba.\nTome u prilog govori i gotovo 10 hiljada pacijenata, koji su nam ukazali poverenje prethodnih godina. Naše stomatološke usluge pružamo u savremenom i prijatnom ambijentu.\nKoristimo najnovija saznanja i poslednju reč tehnike. Veoma nam je bitna vaša udobnost prilikom tretmana jer znamo da vam je bila potrebna hrabrost i da je odlazak kod zubara uvek stresan.\nUz našu pomoć savladajte strah od stomatoloških intervencija.",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/topdent/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Kosovska M2",
+    "phone": "065 52 64 487",
+    "email": "mailto:zorica.lazarevic@yahoo.com?subject:Hello",
+    "website": "https://www.drzoricalazarevic.rs/",
+    "about": "Svedoci smo činjenice da su retki pojedinci koji mogu reći da se ne boje odlaska kod zubara.\nSledom toga,zapitajte se da li idete redovno kod zubara na 6 meseci  ili pomoć stomatologa potražite samo kada zub boli pa nemate drugi izbor?\nRazmislite u kojoj meri vaša loša iskustva sa stomatologom doprinose razvoju straha od zubara kod vaših mališana.\nPredstavljamo vam jednostavno rešenje-pronaći odgovarajućeg stomatologa.\nDanas pacijenti pored osnovne stomatološke usluge očekuju kompletan prijatan doživljaj tj. pozitivno iskustvo sa zubarom.\nZato stomatološka ordinacija Smile Dent Trstenik sa zadovoljstvom primenjuje model personalizacije.\nTo je najnoviji model prema kome se svakom pacijentu kao pojedincu pristupa na jedan unikatan način i pažljivo sagledava širok spektar njihovih potreba i zahteva.\nSmile Dent će svojim mnogostrukim medicinskim pristupom vaše loše iskustvo pretočiti u dobro, a vi ćete vašim pravilnim izborom stomatologa učiniti ogromnu korist vašem opštem zdravlju koje je u neraskidivoj korelaciji sa zdravljem vaših zuba i desni.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/stomatoloska-ordinacija-smile-dent-trstenik/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Koste Manojlovića 51",
+    "phone": "063 33 86 33",
+    "email": "mailto:lukic.dragana.dr@gmail.com?subject:Hello",
+    "website": "https://lukic-dental.com/",
+    "about": "Stomatološka ordinacija Dr Dragana Lukić nudi najbolji odnos cene i kvaliteta zubarskih usluga.\nIntervencije obavljamo stručno, savesno i odgovorno trudeći se da ispoštujemo želje pacijenta.\nBlistav osmeh utiče na poboljšanje samopouzdanja. Tada smo opušteniji i više uživamo u svim prilikama. Zato zdravlje zuba i usta igra bitnu ulogu u našoj svakodnevnici.\nBol u zubima ovo može da poremeti a stomatolog Dragana Lukić stručno i ljubazno može ti pomoći u rešavanju problema i očuvanju šarmantnog osmeha kakav i zaslužuješ.\nZbog straha od bola ljudi često odlažu posetu zubaru. Zato se trudimo da stomatološki tretmani budu što bezbolniji a iskustvo u našoj zubarskoj ordinaciji što prijatnije.\nNedeljom se obavljaju hitne intervencije.",
+    "languages": [
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/gaga_lukic/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Svetog Save 24",
+    "phone": "063 84 88 126",
+    "email": "mailto:dentic.ic@gmail.com?subject:Hello",
+    "website": null,
+    "about": "Privatna stomatološka ordinacija Dentic, osnovana 2001. godine, pruža sve vrste stomatoloških usluga.",
+    "languages": [
+      "Mađarski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Stomatolog",
+      "Stomatološke ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/dentic-ic/"
+  },
+  {
+    "clinic_name": "Lokacija i kontakt informacije",
+    "address": "Sime Šolaje 3",
+    "phone": "064 66 16 479",
+    "email": "mailto:ordinacijabaturan@gmail.com?subject:Hello",
+    "website": null,
+    "about": "Privatna pedijatrijska ordinacija Dr. Ljiljana Baturan u Kuli pruža pouzdanu i kvalitetnu medicinsku uslugu i istinsku brigu o zdravlju vašeg deteta, kao i o njegovom pravilnom rastu i razvoju.\nUsluge koje pruža su: pregledi, dijagnostika i lečenje dece svih uzrasta – od novorođenačkog doba do adolescencije, kao i preventivni pregledi – savetovališta, sistematski pregledi i ultrazvučni skrining pregled kukova.\nPregledi u pedijatrijskoj ordinaciji Dr Ljiljana Baturan obavljaju se radnim danima od 11 do 18h, na adresi Sime Šolaje 3 u Kuli.\nZakazivanje je moguće putem telefona na broj 064/66-16-479.",
+    "languages": [
+      "Engleski",
+      "Srpski"
+    ],
+    "specializations": [
+      "Pedijatar",
+      "Pedijatrijske ordinacije"
+    ],
+    "services": null,
+    "source_file": "ordinacija_links.csv",
+    "url": "https://poliklinike.rs/ordinacija/ordinacija-baturan/"
+  }
+]

@@ -2,7 +2,7 @@
     "selectors": {
         "clinic_list_container": ".tg-view.tg-grid-view",
         "clinic_link": "a",
-        "clinic_namee": "h3 a",
+        "clinic_namee": "h3 > a",
         "clinic_info": "div.tg-usercontactinfo",
         "clinic_name": "div.tg-usercontactinfo > h3",
         "address": "ul.tg-doccontactinfo li address",

@@ -17,7 +17,7 @@ def fetch_html(session: httpx.Client, url: str, referer: str="") -> str:
     if referer:
         headers["Referer"] = referer
     try:
-        response = session.get(url, headers=headers)
+        response = session.get(url, headers=headers, follow_redirects=True)
         response.raise_for_status()
         return response.text
     
