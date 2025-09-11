@@ -8,10 +8,10 @@ The scraper collects:
 
 ## ⚙️ Installation
 1. Clone this repository:
-  git clone https://github.com/your-username/clinic-scraper.git
+  git clone https://github.com/mostafa16755/Health_Dataflow.git
   cd clinic-scraper
 
-2. Create a virtual environment and install dependencies:
+3. Create a virtual environment and install dependencies:
   python -m venv venv
   source venv/bin/activate or venv\Scripts\activate in windows
   pip install -r requirements.txt
@@ -43,7 +43,7 @@ Example Clinic	    https://...
 ## 🛠 How It Works
 - Selectors
   Stored in s_selectors.json
-L  oaded into a Selectors dataclass in read_selectors.py
+  Loaded into a Selectors dataclass in read_selectors.py
 
 - Helper Functions (helper_functions.py)
   create_session() → Persistent HTTP session with random User-Agent
